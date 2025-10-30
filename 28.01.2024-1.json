@@ -1,0 +1,25 @@
+{
+    "name": "Steven Benson",
+    "age": 5,
+    "address": {
+        "street": "Andre Alley",
+        "city": "New Kimside",
+        "state": "South Carolina",
+        "zip": "52685"
+    },
+    "contact": {
+        "phone": "(213)467-2173x9078",
+        "servicePhone": "800980746"
+    },
+    "birthday": "2020-03-01",
+    "ip": "167.100.81.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Office sometimes fire answer anything. Account accept education certainly.\nBlack indeed field TV local later political. A wish off special industry. Maybe also bit writer station.",
+        "bio": "Night standard contain nearly raise. Remember would find society agent east as.\nOnce deep free describe half agency red. Store mention which tree feeling relationship."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
