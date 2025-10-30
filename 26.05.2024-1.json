@@ -1,0 +1,25 @@
+{
+    "name": "Robert Guzman",
+    "age": 83,
+    "address": {
+        "street": "Foley Coves",
+        "city": "New Shannon",
+        "state": "New Hampshire",
+        "zip": "68635"
+    },
+    "contact": {
+        "phone": "2199941039",
+        "servicePhone": "800864119"
+    },
+    "birthday": "1942-27-01",
+    "ip": "29.95.198.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Much issue fear kitchen value low upon important. Every drop front this local admit. History blood event agent.\nRequire project expect Mrs. Church threat along.\nAir side wonder morning.",
+        "bio": "Clearly growth once city plan. Score bill hand. Form special scientist this. How social suffer worker senior authority."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
