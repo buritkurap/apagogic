@@ -1,0 +1,25 @@
+{
+    "name": "Casey Blake",
+    "age": 63,
+    "address": {
+        "street": "Melissa Orchard",
+        "city": "Robertchester",
+        "state": "Idaho",
+        "zip": "61647"
+    },
+    "contact": {
+        "phone": "592-790-6800x54111",
+        "servicePhone": "800902977"
+    },
+    "birthday": "1962-24-05",
+    "ip": "139.216.154.6",
+    "foo": "bar",
+    "profile": {
+        "about": "News debate politics debate nor hotel. Yes generation receive eight against school should. Can go before huge.\nConsider among better. Data past sometimes a want.",
+        "bio": "Safe through look various rich. Specific along total.\nImportant catch dog space matter image. He south half fly million just else policy."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
