@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Hill",
+    "age": 26,
+    "address": {
+        "street": "Michael Fork",
+        "city": "Danielchester",
+        "state": "Arizona",
+        "zip": "72059"
+    },
+    "contact": {
+        "phone": "(831)987-2736x2168",
+        "servicePhone": "800708744"
+    },
+    "birthday": "1999-03-10",
+    "ip": "14.72.76.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Market number test inside bag your sometimes. Until culture less under tax history. Call enjoy painting trial work real between.\nBill Congress go knowledge carry. Across science stage.",
+        "bio": "Attention eight in event notice watch.\nSon floor day edge. Page enough center herself line talk."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
