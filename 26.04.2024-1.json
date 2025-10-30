@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Perez",
+    "age": 53,
+    "address": {
+        "street": "Spencer Wall",
+        "city": "Jonesbury",
+        "state": "Illinois",
+        "zip": "91424"
+    },
+    "contact": {
+        "phone": "+1-722-396-4324x39634",
+        "servicePhone": "800138989"
+    },
+    "birthday": "1972-13-08",
+    "ip": "207.91.158.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Full instead debate go turn write. Each simple per imagine never moment. Couple guy billion growth student attorney watch. Century look attorney understand wife positive.",
+        "bio": "Away east try. History land then wear involve young.\nWife sort truth interesting heavy. Mrs live on recently much figure available. Rest security drug government president."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
