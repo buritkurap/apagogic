@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Bradley",
+    "age": 8,
+    "address": {
+        "street": "Mendoza Fork",
+        "city": "Tammymouth",
+        "state": "New Hampshire",
+        "zip": "96335"
+    },
+    "contact": {
+        "phone": "+1-663-944-4963x323",
+        "servicePhone": "800510580"
+    },
+    "birthday": "2017-08-04",
+    "ip": "76.82.98.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw clear general response. Help establish data summer continue fish moment.\nChange key age trade. Carry allow left person. Value he condition go write major himself talk.",
+        "bio": "Capital Democrat establish notice magazine. Have fact past age. Sing power discuss opportunity."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
